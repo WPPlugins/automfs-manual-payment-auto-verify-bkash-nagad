@@ -55,56 +55,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</ol>
 	</section>
 
-	<section class="acbn-doc-section">
-		<div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
-			<div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-				<h2 style="margin:0;">Android Phone Setup</h2>
-				<span class="acbn-apple-pill acbn-apple-pill-success">Android App</span>
-			</div>
-			<a href="<?php echo esc_url( 'https://drive.google.com/file/d/1dwuhWd1OzMN6G7GFn--OkFntSJCScH9L/view?usp=sharing' ); ?>" target="_blank" rel="noopener noreferrer" class="acbn-apple-btn acbn-apple-btn-primary">Download Android App (APK)</a>
+	<section class="acbn-doc-section acbn-doc-coming-soon">
+		<div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
+			<h2 style="margin:0;">Android Phone Setup</h2>
+			<span class="acbn-apple-pill acbn-apple-pill-neutral">Coming Soon</span>
 		</div>
-		<p class="acbn-apple-card-desc">Download and install the AutoMFS Android app on the phone that receives your bKash and Nagad SMS notifications, then link it to your WordPress site.</p>
-
-		<div class="acbn-apple-notice acbn-apple-notice-warning" style="margin-bottom:16px;">
-			<span><strong>Important before installing:</strong> Because this APK is installed directly (outside Google Play), you need to temporarily turn off <strong>Google Play Protect</strong> while installing the app, otherwise Android may block the installation.</span>
-		</div>
-
-		<h3>Step 1: Disable Google Play Protect &amp; Install the App</h3>
-		<ol class="acbn-doc-steps">
-			<li>Download the APK using the <strong>Download Android App (APK)</strong> button above.</li>
-			<li>Open the <strong>Google Play Store</strong> app on your Android phone.</li>
-			<li>Tap your <strong>Profile icon</strong> in the top-right corner and select <strong>Play Protect</strong>.</li>
-			<li>Tap the <strong>Settings (gear) icon</strong> in the top-right corner of the Play Protect screen.</li>
-			<li>Turn <strong>off</strong> <strong>Scan apps with Play Protect</strong> (and confirm if prompted).</li>
-			<li>Open the downloaded <code>.apk</code> file to install the AutoMFS app. If Android asks for permission to install from unknown sources, tap <strong>Settings</strong> and enable <strong>Allow from this source</strong>.</li>
-			<li>Once installation finishes, open the app and grant SMS permissions when prompted. <em>(You may re-enable Google Play Protect after the app is installed.)</em></li>
-		</ol>
-
-		<h3>Step 2: Create a Device &amp; Connect the App</h3>
-		<ol class="acbn-doc-steps">
-			<li><strong>Create a device in WordPress:</strong> Go to <a href="<?php echo esc_url( admin_url( 'admin.php?page=acbn-mfs-devices' ) ); ?>">AutoMFS &rarr; Devices</a>, enter a device name (for example, <em>Primary Android Phone</em>), and click <strong>Add Device</strong>. Copy the generated <strong>Device Token</strong>.</li>
-			<li><strong>Copy your webhook details:</strong> Go to <a href="<?php echo esc_url( $webhook_page_url ); ?>">AutoMFS &rarr; Webhook Settings</a> and keep these three values ready:
-				<ul>
-					<li><strong>SMS Webhook URL</strong></li>
-					<li><strong>Webhook Secret Key</strong> (click the eye icon to reveal it or click <strong>Copy Key</strong>)</li>
-					<li><strong>Connection Test (Ping) URL</strong></li>
-				</ul>
-			</li>
-			<li><strong>Enter details in the Android app:</strong> Open the <strong>AutoMFS</strong> app on your phone and fill in each field:
-				<ul>
-					<li><strong>Webhook URL:</strong> Paste your <strong>SMS Webhook URL</strong> from <a href="<?php echo esc_url( $webhook_page_url ); ?>">AutoMFS &rarr; Webhook Settings</a>.</li>
-					<li><strong>Secret:</strong> Paste your <strong>Webhook Secret Key</strong> from the Webhook Settings page.</li>
-					<li><strong>Ping URL:</strong> Paste your <strong>Connection Test (Ping) URL</strong> from the Webhook Settings page.</li>
-					<li><strong>Device Token:</strong> Paste the <strong>Device Token</strong> copied from <a href="<?php echo esc_url( admin_url( 'admin.php?page=acbn-mfs-devices' ) ); ?>">AutoMFS &rarr; Devices</a>.</li>
-				</ul>
-			</li>
-			<li>Save the configuration in the app and tap the test/ping option to verify connectivity.</li>
-			<li>Return to <strong>WordPress Admin &rarr; AutoMFS &rarr; Webhook Settings</strong> and click <strong>Refresh Status</strong>. The status badge should turn green (<strong>&#9679; Device Connected</strong>).</li>
-		</ol>
-	</section>
-
-	<section class="acbn-doc-section">
-		<h2>Need Help?</h2>
-		<p class="acbn-apple-card-desc" style="margin-bottom:0;">If you run into any issues while installing the app or connecting your device, please contact us at <a href="mailto:automfs@connectivo.net">automfs@connectivo.net</a>.</p>
+		<p class="acbn-apple-card-desc" style="margin-bottom:0;">The dedicated AutoMFS Android SMS-forwarding app is currently under development and will be available soon. For now, please use an iPhone with the <strong>iOS Shortcuts</strong> automation above.</p>
 	</section>
 </div>

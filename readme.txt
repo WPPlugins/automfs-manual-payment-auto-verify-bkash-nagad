@@ -88,13 +88,6 @@ No. The customer enters the Transaction ID only. If the incoming payment SMS inc
 = Where can I get support? =
 Visit [the AutoMFS website](https://automfs.connectivo.net/) or email automfs@connectivo.net. When requesting help, do not send your webhook secret or device token.
 
-== Screenshots ==
-
-1. bKash Payment Gateway Layout
-2. Nagad Payment Gateway Layout
-3. Admin Webhook Connection Page
-4. Gateway Interface Template
-
 == Changelog ==
 
 = 1.0.1 =
@@ -104,8 +97,3 @@ Visit [the AutoMFS website](https://automfs.connectivo.net/) or email automfs@co
 
 = 1.0.0 =
 * Initial release with bKash & Nagad TrxID-based auto-verification (10-char bKash / 8-char Nagad), Digital vs. Physical post-match order status rules, 5 modal templates, 30-second live verification loader with checkmark confirmation, support contact fallback screen, cash-out fee calculator, device token management, transaction logs, and iOS Shortcuts webhook support.
-
-== Upgrade Notice ==
-
-= 1.0.1 =
-Updates the plugin text domain to match the WordPress.org slug and improves device token concurrency handling and uninstall cleanup.
