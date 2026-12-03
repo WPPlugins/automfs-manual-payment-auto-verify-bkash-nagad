@@ -1,0 +1,752 @@
+/* AutoMFS Admin — Clean Apple-Style UI */
+.acbn-mfs-admin-page {
+	box-sizing: border-box;
+	color: #1d1d1f;
+	font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	margin: 20px 0 40px;
+	max-width: 100%;
+	padding-right: 20px;
+	width: 100%;
+	-webkit-font-smoothing: antialiased;
+}
+
+.acbn-mfs-admin-page *,
+.acbn-mfs-admin-page *::before,
+.acbn-mfs-admin-page *::after {
+	box-sizing: border-box;
+}
+
+.acbn-apple-header {
+	align-items: flex-end;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: space-between;
+	margin-bottom: 20px;
+}
+
+.acbn-apple-header h1 {
+	color: #1d1d1f;
+	font-size: 28px;
+	font-weight: 700;
+	letter-spacing: -0.025em;
+	line-height: 1.2;
+	margin: 0;
+	padding: 0;
+}
+
+.acbn-apple-subtitle {
+	color: #6e6e73;
+	font-size: 14px;
+	line-height: 1.5;
+	margin: 6px 0 0;
+}
+
+.acbn-apple-card {
+	background: #ffffff;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 16px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.03);
+	margin-top: 18px;
+	padding: 24px;
+	width: 100%;
+}
+
+.acbn-apple-card-compact {
+	padding: 18px 22px;
+}
+
+.acbn-apple-card h2 {
+	color: #1d1d1f;
+	font-size: 17px;
+	font-weight: 600;
+	letter-spacing: -0.015em;
+	margin: 0 0 6px;
+}
+
+.acbn-apple-card-desc {
+	color: #6e6e73;
+	font-size: 13px;
+	line-height: 1.5;
+	margin: 0 0 18px;
+}
+
+.acbn-apple-divider {
+	border: 0;
+	border-top: 1px solid #e5e5ea;
+	margin: 22px 0;
+}
+
+/* Status & Pills */
+.acbn-apple-pill {
+	align-items: center;
+	border-radius: 9999px;
+	display: inline-flex;
+	font-size: 12px;
+	font-weight: 600;
+	gap: 6px;
+	letter-spacing: -0.005em;
+	line-height: 1;
+	padding: 6px 12px;
+}
+
+.acbn-apple-pill-success {
+	background: #eaf8ee;
+	color: #147a32;
+}
+
+.acbn-apple-pill-danger {
+	background: #fdecec;
+	color: #c41e22;
+}
+
+.acbn-apple-pill-neutral {
+	background: #f2f2f7;
+	color: #48484a;
+}
+
+/* Notices */
+.acbn-apple-notice {
+	align-items: center;
+	background: #ffffff;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-left: 4px solid #0071e3;
+	border-radius: 12px;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+	color: #1d1d1f;
+	display: flex;
+	font-size: 13.5px;
+	font-weight: 500;
+	justify-content: space-between;
+	margin: 0 0 16px;
+	padding: 12px 16px;
+}
+
+.acbn-apple-notice-success {
+	border-left-color: #28a745;
+}
+
+.acbn-apple-notice-warning {
+	border-left-color: #ff9f0a;
+}
+
+/* Buttons */
+.acbn-apple-btn {
+	align-items: center;
+	border: 1px solid transparent;
+	border-radius: 10px;
+	cursor: pointer;
+	display: inline-flex;
+	font-family: inherit;
+	font-size: 13px;
+	font-weight: 600;
+	gap: 6px;
+	justify-content: center;
+	line-height: 1;
+	min-height: 36px;
+	padding: 8px 15px;
+	text-decoration: none;
+	transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+	white-space: nowrap;
+}
+
+.acbn-apple-btn:active {
+	transform: scale(0.985);
+}
+
+.acbn-apple-btn-primary {
+	background: #0071e3;
+	color: #ffffff;
+}
+
+.acbn-apple-btn-primary:hover,
+.acbn-apple-btn-primary:focus {
+	background: #0077ed;
+	color: #ffffff;
+}
+
+.acbn-apple-btn-secondary {
+	background: #f5f5f7;
+	border-color: rgba(0, 0, 0, 0.08);
+	color: #1d1d1f;
+}
+
+.acbn-apple-btn-secondary:hover,
+.acbn-apple-btn-secondary:focus {
+	background: #e8e8ed;
+	color: #1d1d1f;
+}
+
+.acbn-apple-btn-bkash {
+	background: #e2136e;
+	color: #ffffff;
+}
+
+.acbn-apple-btn-bkash:hover,
+.acbn-apple-btn-bkash:focus {
+	background: #c90f60;
+	color: #ffffff;
+}
+
+.acbn-apple-btn-nagad {
+	background: #f26522;
+	color: #ffffff;
+}
+
+.acbn-apple-btn-nagad:hover,
+.acbn-apple-btn-nagad:focus {
+	background: #dc581a;
+	color: #ffffff;
+}
+
+.acbn-apple-btn-danger {
+	background: #fdecec;
+	border-color: rgba(196, 30, 34, 0.14);
+	color: #c41e22;
+}
+
+.acbn-apple-btn-danger:hover,
+.acbn-apple-btn-danger:focus {
+	background: #fad8d8;
+	color: #a1161a;
+}
+
+/* Forms & Inputs */
+.acbn-apple-field-grid {
+	display: grid;
+	gap: 18px;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.acbn-apple-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.acbn-apple-field-row {
+	border-bottom: 1px solid #f2f2f7;
+	display: grid;
+	gap: 16px;
+	grid-template-columns: 220px minmax(0, 1fr);
+	padding: 16px 0;
+}
+
+.acbn-apple-field-row:first-child {
+	padding-top: 4px;
+}
+
+.acbn-apple-field-row:last-child {
+	border-bottom: 0;
+	padding-bottom: 4px;
+}
+
+.acbn-apple-label {
+	color: #1d1d1f;
+	font-size: 13.5px;
+	font-weight: 600;
+	padding-top: 6px;
+}
+
+.acbn-apple-help {
+	color: #6e6e73;
+	font-size: 12.5px;
+	line-height: 1.45;
+	margin: 4px 0 0;
+}
+
+.acbn-apple-input,
+.acbn-apple-select,
+.acbn-apple-textarea {
+	appearance: none;
+	background: #fbfbfd !important;
+	border: 1px solid #d2d2d7 !important;
+	border-radius: 10px !important;
+	color: #1d1d1f !important;
+	font-family: inherit;
+	font-size: 13.5px !important;
+	line-height: 1.4 !important;
+	max-width: 100%;
+	padding: 8px 12px !important;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+	width: 100%;
+}
+
+.acbn-apple-input:focus,
+.acbn-apple-select:focus,
+.acbn-apple-textarea:focus {
+	background: #ffffff !important;
+	border-color: #0071e3 !important;
+	box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.18) !important;
+	outline: none !important;
+}
+
+.acbn-apple-input-code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+	font-size: 12.5px !important;
+}
+
+.acbn-apple-input-group {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+	width: 100%;
+}
+
+.acbn-apple-input-group .acbn-apple-input,
+.acbn-apple-input-with-icons {
+	flex: 1 1 auto;
+}
+
+.acbn-apple-input-with-icons {
+	position: relative;
+	width: 100%;
+}
+
+.acbn-apple-input-with-icons .acbn-apple-input {
+	padding-right: 76px !important;
+	width: 100%;
+}
+
+.acbn-apple-field-icons {
+	align-items: center;
+	display: inline-flex;
+	gap: 4px;
+	position: absolute;
+	right: 8px;
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+.acbn-apple-icon-btn {
+	align-items: center;
+	background: transparent;
+	border: 0;
+	border-radius: 7px;
+	color: #6e6e73;
+	cursor: pointer;
+	display: inline-flex;
+	height: 28px;
+	justify-content: center;
+	padding: 0;
+	transition: background-color 0.15s ease, color 0.15s ease;
+	width: 28px;
+}
+
+.acbn-apple-icon-btn:hover,
+.acbn-apple-icon-btn:focus {
+	background: #ececf1;
+	color: #1d1d1f;
+	outline: none;
+}
+
+.acbn-apple-icon-btn-danger:hover,
+.acbn-apple-icon-btn-danger:focus {
+	background: #fdecec;
+	color: #c41e22;
+}
+
+.acbn-apple-toggle {
+	align-items: center;
+	color: #1d1d1f;
+	cursor: pointer;
+	display: inline-flex;
+	font-size: 13px;
+	font-weight: 600;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+/* Status Banner & Quick Nav */
+.acbn-apple-status-bar {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	justify-content: space-between;
+}
+
+.acbn-apple-status-meta {
+	color: #6e6e73;
+	font-size: 13px;
+	margin: 10px 0 0;
+}
+
+.acbn-apple-status-meta strong {
+	color: #1d1d1f;
+}
+
+.acbn-apple-quick-links {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: space-between;
+}
+
+.acbn-apple-btn-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+/* WooCommerce Order Admin Box */
+.acbn-admin-payment-info {
+	background: #fbfbfd;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-left: 3.5px solid;
+	border-radius: 10px;
+	margin-top: 12px;
+	padding: 12px 14px;
+}
+
+/* Modal Templates Grid */
+.acbn-template-form {
+	margin-top: 18px;
+	width: 100%;
+}
+
+.acbn-template-grid {
+	display: grid;
+	gap: 18px;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	width: 100%;
+}
+
+.acbn-template-card {
+	background: #ffffff;
+	border: 1.5px solid rgba(0, 0, 0, 0.1);
+	border-radius: 16px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	min-width: 0;
+	padding: 18px;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.acbn-template-card:hover {
+	border-color: rgba(0, 113, 227, 0.45);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+	transform: translateY(-1px);
+}
+
+.acbn-template-card.is-selected {
+	border-color: #0071e3;
+	box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.15);
+}
+
+.acbn-template-card-header {
+	align-items: flex-start;
+	display: flex;
+	gap: 8px;
+	justify-content: space-between;
+	margin-bottom: 14px;
+}
+
+.acbn-template-card-title {
+	color: #1d1d1f;
+	font-size: 14px;
+	font-weight: 600;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.acbn-template-card-title input {
+	margin-right: 6px;
+}
+
+.acbn-template-active-badge {
+	background: #0071e3;
+	border-radius: 9999px;
+	color: #ffffff;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.03em;
+	padding: 4px 9px;
+}
+
+.acbn-template-preview {
+	margin-bottom: 14px;
+}
+
+.acbn-template-description {
+	color: #6e6e73;
+	font-size: 12.5px;
+	line-height: 1.48;
+	margin: 0 0 14px;
+}
+
+.acbn-template-card-action {
+	border-top: 1px solid #f2f2f7;
+	padding-top: 12px;
+	text-align: center;
+}
+
+.acbn-template-card-action .acbn-apple-btn {
+	width: 100%;
+}
+
+.acbn-template-submit {
+	margin-top: 20px;
+}
+
+/* Documentation */
+.acbn-doc-section {
+	background: #ffffff;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 16px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.03);
+	margin-top: 18px;
+	overflow-wrap: anywhere;
+	padding: 24px;
+}
+
+.acbn-doc-section h2 {
+	color: #1d1d1f;
+	font-size: 17px;
+	font-weight: 600;
+	margin-top: 0;
+}
+
+.acbn-doc-steps > li {
+	line-height: 1.55;
+	margin-bottom: 12px;
+}
+
+.acbn-doc-steps ul {
+	margin-left: 20px;
+	margin-top: 6px;
+}
+
+/* Devices */
+.acbn-device-panel {
+	background: #ffffff;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 16px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.03);
+	margin-top: 18px;
+	padding: 24px;
+}
+
+.acbn-device-panel h2 {
+	color: #1d1d1f;
+	font-size: 17px;
+	font-weight: 600;
+	margin-top: 0;
+}
+
+.acbn-device-add-form {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.acbn-device-add-form label {
+	color: #1d1d1f;
+	font-size: 13.5px;
+	font-weight: 600;
+	width: 100%;
+}
+
+.acbn-device-add-form input[type="text"] {
+	flex: 1 1 260px;
+	max-width: 380px;
+}
+
+/* Tables (Transaction Logs & Devices) */
+.acbn-device-table-wrap {
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+.acbn-apple-table {
+	border: 0;
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.acbn-apple-table th {
+	border-bottom: 1px solid #e5e5ea;
+	color: #6e6e73;
+	font-size: 11.5px;
+	font-weight: 600;
+	letter-spacing: 0.03em;
+	padding: 11px 12px;
+	text-align: left;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.acbn-apple-table td {
+	border-bottom: 1px solid #f2f2f7;
+	color: #1d1d1f;
+	font-size: 13px;
+	padding: 13px 12px;
+	vertical-align: middle;
+}
+
+.acbn-apple-table tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.acbn-apple-table tbody tr:hover td {
+	background: #fbfbfd;
+}
+
+/* Transaction Log Filters */
+.acbn-log-filters {
+	align-items: flex-end;
+	background: #ffffff;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 16px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.03);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 18px 0;
+	padding: 18px 20px;
+}
+
+.acbn-log-filters label {
+	color: #1d1d1f;
+	display: flex;
+	flex: 1 1 135px;
+	flex-direction: column;
+	font-size: 12.5px;
+	font-weight: 600;
+	gap: 6px;
+	min-width: 125px;
+}
+
+.acbn-log-filters .acbn-apple-input,
+.acbn-log-filters .acbn-apple-select {
+	height: 38px !important;
+	min-height: 38px !important;
+	padding: 0 12px !important;
+}
+
+.acbn-log-filter-actions {
+	align-items: center;
+	display: flex;
+	flex: 0 0 auto;
+	flex-wrap: nowrap;
+	gap: 8px;
+}
+
+.acbn-log-filter-actions .acbn-apple-btn {
+	font-size: 13.5px;
+	height: 38px;
+	min-height: 38px;
+	padding: 0 18px;
+}
+
+.acbn-log-summary {
+	color: #6e6e73;
+	font-size: 13px;
+	font-weight: 500;
+	margin: 0 0 12px;
+}
+
+.acbn-log-provider,
+.acbn-log-status {
+	border-radius: 9999px;
+	display: inline-flex;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1;
+	padding: 5px 10px;
+}
+
+.acbn-log-provider-bkash {
+	background: #fff0f6;
+	color: #e2136e;
+}
+
+.acbn-log-provider-nagad {
+	background: #fff4e5;
+	color: #d97706;
+}
+
+.acbn-log-provider-unknown {
+	background: #f2f2f7;
+	color: #6e6e73;
+}
+
+.acbn-log-status-matched {
+	background: #eaf8ee;
+	color: #147a32;
+}
+
+.acbn-log-status-unused {
+	background: #fdecec;
+	color: #c41e22;
+}
+
+.acbn-log-message {
+	background: #f5f5f7;
+	border-radius: 10px;
+	font-size: 12px;
+	margin: 8px 0 0;
+	max-width: 420px;
+	padding: 10px 12px;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.acbn-apple-pagination .page-numbers {
+	background: #ffffff;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 8px;
+	color: #1d1d1f;
+	display: inline-block;
+	font-size: 12.5px;
+	font-weight: 600;
+	margin-right: 4px;
+	padding: 6px 11px;
+	text-decoration: none;
+}
+
+.acbn-apple-pagination .page-numbers.current {
+	background: #0071e3;
+	border-color: #0071e3;
+	color: #ffffff;
+}
+
+@media screen and (max-width: 720px) {
+	.acbn-apple-field-row {
+		gap: 8px;
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.acbn-apple-label {
+		padding-top: 0;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.acbn-mfs-admin-page {
+		margin: 14px 10px 30px 0;
+	}
+
+	.acbn-apple-card,
+	.acbn-doc-section,
+	.acbn-device-panel {
+		padding: 16px;
+	}
+
+	.acbn-template-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.acbn-log-filters {
+		padding: 16px;
+	}
+
+	.acbn-log-filters label {
+		flex: 1 1 100%;
+	}
+}
